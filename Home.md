@@ -44,7 +44,7 @@ The tasks are organized by their relationships and dependencies between each oth
 Directed acyclic graph implies that your pipeline can only move forwards, not backwards.  
 A task can retry, but a task can’t be rerun after it has completed and another task downstream has begun.  
 
-![Fan in and fan out DAG example](doc/images/Airflow_DAG.jpeg "Fan in/out DAG example")
+![Fan in and fan out DAG example](https://github.com/OrSayag90/AirflowHandsOnTutorial/blob/d0b916f69bcd6058c0a10927b9b85b757e0e8da8/doc/images/Airflow_DAG.jpeg "Fan in/out DAG example")
 
 
 
@@ -58,7 +58,7 @@ Ideally, tasks are independent of one another, but at times, that is impossible 
 This intercommunication is done by an xcom (stands for “cross-communication”). XComs can be “pushed” (sent) or “pulled” (received) between tasks.  
 You may need to push the return value of one task to the xcom table so that you can pull the value from the xcom table in the next task and use it as a parameter.
 
-![XCom Example](doc/images/Airflow_Xcom.jpeg "XCom Example")
+![XCom Example](https://github.com/OrSayag90/AirflowHandsOnTutorial/blob/d0b916f69bcd6058c0a10927b9b85b757e0e8da8/doc/images/Airflow_Xcom.jpeg "XCom Example")
 
 
 ### Sensors
