@@ -69,5 +69,5 @@ and then succeed so their downstream tasks can run.
 
 ### Variables
 
-Variables are Airflow's runtime configuration concept - a general key/value store that is global and can be queried from your tasks,  
+Variables are Airflow's runtime configuration concept - a general key/value store that is global and can be queried from your tasks,
  and easily set via Airflow's user interface, or bulk-uploaded as a JSON file.
