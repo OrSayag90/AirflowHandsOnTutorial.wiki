@@ -1,7 +1,7 @@
 Welcome to the AirflowHandsOnTutorial wiki!
 
-  * [History](#history)
   * [Overview](#overview)
+  * [History](#history)
   * [Basic Concepts](#basic-concepts)
     + [Tasks/Operators](#tasks-operators)
     + [DAG](#dag)
@@ -14,6 +14,15 @@ Welcome to the AirflowHandsOnTutorial wiki!
     + [Deploying Airflow on docker compose](#deploying-airflow-on-docker-compose)
 
 
+## Overview
+- A platform for programmatically authoring, scheduling, and monitoring workflows
+- Completely open source
+- Airflow was originally created to solve the issues that come with long-running cron tasks and hefty scripts
+- Airflow has readily available plugins for interacting with most common external systems. You can also create your own plugins as needed
+Anything you can do in Python, you can do in Airflow
+
+With Airflow, workflows are architected and expressed as Directed Acyclic Graphs (DAGs), with each node of the DAG representing a specific task
+
 
 ## History
 Airflow was created by Airbnb in 2015. Their vision was to become a fully data-driven organization.  
@@ -23,14 +32,6 @@ them to quickly author, iterate on, and monitor their batch data pipelines.
 Since the first commit, Airflow has come a long way. The project joined the official Apache Foundation Incubator in 2016, where it lived and grew until it graduated as a top-level project on 2019.
 On late 2020, Airflow 2.0 was released, bringing with it major upgrades and powerful new features. 
 
-## Overview
-- A platform for programmatically authoring, scheduling, and monitoring workflows
-- Completely open source
-- Airflow was originally created to solve the issues that come with long-running cron tasks and hefty scripts
-- Airflow has readily available plugins for interacting with most common external systems. You can also create your own plugins as needed
-Anything you can do in Python, you can do in Airflow
-
-With Airflow, workflows are architected and expressed as Directed Acyclic Graphs (DAGs), with each node of the DAG representing a specific task
 
 ## Basic Concepts
 ### Tasks/Operators
