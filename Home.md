@@ -35,9 +35,8 @@ On late 2020, Airflow 2.0 was released, bringing with it major upgrades and powe
 
 ## Basic Concepts
 ### Tasks/Operators
-Tasks are ideally independent pieces that don’t rely on information from another task.  
-Operator class objects turn into tasks when they are run. Operator classes can be imported, and instantiating the class produces the class object.  
-The instantiating (running the operator code) of that object is the task.
+Operators are the main building blocks of Airflow DAGs. They are classes that encapsulate logic to do a unit of work.     
+When you create an instance of an operator in a DAG and provide it with it's required parameters, it becomes a task. 
 
 ### DAG
 DAG, or directed acyclic graphs, are a collection of all of the tasks, units of work, in the pipeline.  
